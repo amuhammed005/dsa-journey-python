@@ -1,4 +1,9 @@
-class Solution():    
+"""Solution for counting numbers with an even number of digits."""
+
+
+class Solution:
+    """Count integers that have an even number of digits."""
+
     def count_numbers_with_even_digits(self, nums: list[int]) -> int:
         """
         Return the count of integers that contain an even number of digits.
@@ -22,8 +27,3 @@ class Solution():
                 even_count += 1
 
         return even_count
-
-if __name__ == "__main__":
-    solution = Solution()
-
-    print(solution.even_number_length([7, 234, 44, 18, 56769, 235465758, 3333, 337, 1, 0, 89]))

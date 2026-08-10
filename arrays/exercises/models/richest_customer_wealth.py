@@ -1,4 +1,9 @@
+"""Solutions for finding the customer with the greatest total wealth."""
+
+
 class Solution:
+    """Calculate the greatest total wealth across customer accounts."""
+
     def richest_customer_wealth_solution_one(self, accounts: list[list[int]]) -> str:
         """
         Return the largest total wealth among all customers.
@@ -38,14 +43,3 @@ class Solution:
             O(1), excluding the input.
         """
         return max(sum(account) for account in accounts)
-
-
-accounts = [[23, 45, 11], [18, 99], [1000, 2000], [700]]
-if __name__ == "__main__":
-    solution = Solution()
-    print()
-    print(f"{'- '*5}Solution One {'-'*5}")
-    print(f"{solution.richest_customer_wealth_solution_one(accounts)}")
-    print()
-    print(f"{'- '*5}Solution Two {'-'*5}")
-    print(f"Total Wealth: ${solution.richest_customer_wealth_solution_two(accounts)}")
