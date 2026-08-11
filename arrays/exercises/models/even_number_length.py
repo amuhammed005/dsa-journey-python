@@ -4,7 +4,16 @@
 class Solution:
     """Count integers that have an even number of digits."""
 
-    def count_numbers_with_even_digits(self, nums: list[int]) -> int:
+    def __init__(self, nums: list[int]) -> None:
+        """
+        Store the numbers to search even length.
+
+        Args:
+            nums: A list of integers to search.
+        """
+        self.nums = nums
+
+    def count_numbers_with_even_digits(self) -> int:
         """
         Return the count of integers that contain an even number of digits.
 
@@ -22,7 +31,7 @@ class Solution:
             O(d), due to converting each integer to its string representation.
         """
         even_count = 0
-        for num in nums:
+        for num in self.nums:
             if len(str(abs(num))) % 2 == 0:
                 even_count += 1
 

@@ -59,8 +59,8 @@ def main() -> None:
     user_input = choose_algorithm()
     match user_input:
         case 1:
-            even_number_solution = EvenNumberLengthSolution()
-            print(even_number_solution.count_numbers_with_even_digits([7, 234, 44, 18]))
+            even_number_solution = EvenNumberLengthSolution(nums=[7, 234, 44, 18])
+            print(even_number_solution.count_numbers_with_even_digits())
         case 2:
             wealth_solution = RichestCustomerWealthSolution()
             print(wealth_solution.richest_customer_wealth_solution_two([[23, 45, 11], [1000, 2000]]))
